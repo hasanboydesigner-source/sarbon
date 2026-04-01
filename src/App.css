@@ -167,7 +167,7 @@
 
   &::before,
   &::after {
-    content: '';
+    content: "";
     position: absolute;
     top: -4.5px;
     border: 5px solid transparent;
@@ -181,4 +181,47 @@
     right: 0;
     border-right-color: var(--border);
   }
+}
+
+/* Compact button styles */
+.compact-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-sm);
+  justify-content: center;
+  margin-top: var(--sp-md);
+}
+
+.compact-buttons button {
+  padding: var(--sp-sm) var(--sp-md);
+  font-size: 14px;
+  border: 1px solid var(--c-gold);
+  background: var(--c-bg);
+  color: var(--c-gold);
+  border-radius: 5px;
+  transition:
+    background var(--tr-fast),
+    color var(--tr-fast);
+}
+
+.compact-buttons button:hover {
+  background: var(--c-gold);
+  color: var(--c-white);
+}
+
+/* Adjusted spacing for compact layout */
+.compact-section {
+  padding: var(--sp-md);
+  text-align: center;
+}
+
+.compact-section h2 {
+  font-size: 1.8rem;
+  margin-bottom: var(--sp-sm);
+}
+
+.compact-section p {
+  font-size: 1rem;
+  color: var(--c-text-muted);
+  margin-bottom: var(--sp-md);
 }
